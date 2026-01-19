@@ -1,0 +1,55 @@
+# Dependencies
+node_modules/
+
+# Environment
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+.qwen/
+
+# Logs
+*.log
+
+# Packages
+*.tgz
+
+# Next.js
+.next/
+
+# Backend build
+dist/
+
+# Lock files
+pnpm-lock.yaml
+yarn.lock
+package-lock.json
+
+# Sensitive files
+*.pem
+*.key
+*.crt
+*.env.local
+*.env.production
+*.env.test
+
+# Turbopack
+.turbopack/
+
+# Prisma
+prisma/migrations/
+prisma/schema.db
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Ignore all .env files except .env.example
+.env*
+!*.example

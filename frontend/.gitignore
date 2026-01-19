@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+
+# Production
+.next/
+out/
+
+# Environment
+.env.local
+.env.production
+.env.development
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Build outputs
+dist/
+build/
+
+# Coverage
+coverage/
+.nyc_output/
+
+# Next.js
+.next/
+__next/
+*.next/
+.next/cache/
+
+# Temporary files
+*.tmp
+*.bak
+
+# Private files
+*.pem
+*.key
+*.crt
+
+# Package manager
+pnpm-lock.yaml
+yarn.lock
